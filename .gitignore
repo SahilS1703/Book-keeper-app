@@ -1,0 +1,21 @@
+# 1. Dependency Folders
+# This ignores the massive node_modules folder sitting at your root
+node_modules/
+
+# 2. Secret Environment Variables
+# This specifically blocks the backend/.env file seen in your sidebar
+.env
+backend/.env
+
+# 3. OS System Junk Files
+# Prevents Mac and Windows from uploading hidden system thumbnail cache files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 4. Debug Logs
+# If npm ever encounters an error and generates log dumps, ignore them
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
